@@ -1,0 +1,5 @@
+(executables
+ (names speed)
+ (modules speed)
+ (libraries x509 mirage-crypto mirage-crypto-rng mirage-crypto-rng.unix
+   mirage-crypto-ec))
